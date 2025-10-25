@@ -1,0 +1,108 @@
+<html>
+<head>
+  <title>GTA V Career Page</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script>
+    $(document).ready(function(){
+      $(".apply-btn").click(function(){
+        alert("Your application has been submitted!");
+      });
+
+      $(".job").hover(function(){
+        $(this).css("transform", "scale(1.02)");
+      }, function(){
+        $(this).css("transform", "scale(1)");
+      });
+    });
+  </script>
+  <style>
+    body {
+      background-color: #1e1e1e;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      text-align: center;
+      padding: 20px;
+      background-color: #000;
+      margin: 0;
+    }
+
+    .career-container {
+      max-width: 800px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: #2c2c2c;
+      border-radius: 10px;
+    }
+
+    .job {
+      padding: 15px;
+      margin-bottom: 15px;
+      background-color: #3d3d3d;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+    }
+
+    .job:hover {
+      background-color: #505050;
+      cursor: pointer;
+    }
+
+    .job h2 {
+      margin-top: 0;
+      color: #00ff99;
+    }
+
+    .apply-btn {
+      background-color: #00ff99;
+      border: none;
+      padding: 8px 15px;
+      border-radius: 5px;
+      color: #000;
+      cursor: pointer;
+      margin-top: 10px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .apply-btn:hover {
+      background-color: #00cc7a;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>GTA V Career Opportunities</h1>
+
+  <div class="career-container">
+    <div class="job">
+      <h2>Wheelman</h2>
+      <p>Drive the crew to safety after a heist and evade the cops through Los Santos streets.</p>
+      <button class="apply-btn">Apply Now</button>
+    </div>
+
+    <div class="job">
+      <h2>Sniper Specialist</h2>
+      <p>Take high-precision shots during missions and provide cover for your team.</p>
+      <button class="apply-btn">Apply Now</button>
+    </div>
+
+    <div class="job">
+      <h2>Hacker</h2>
+      <p>Bypass security systems and disable alarms during high-stake robberies.</p>
+      <button class="apply-btn">Apply Now</button>
+    </div>
+
+    <div class="job">
+      <h2>Demolition Expert</h2>
+      <p>Handle explosives for high-risk jobs and control structural take-downs.</p>
+      <button class="apply-btn">Apply Now</button>
+    </div>
+  </div>
+
+</body>
+</html>
